@@ -21,17 +21,17 @@ To get started with Spring PetClinic, follow these steps:
 
 1. **Clone the Repository**: Clone the Spring PetClinic repository to your local machine using the following command:
 
-git clone https://github.com/spring-projects/spring-petclinic.git
+- git clone https://github.com/spring-projects/spring-petclinic.git
 
 2. **Build the Project**: Navigate to the project directory and build the project using Maven:
 
-cd spring-petclinic
-./mvnw package
+- cd spring-petclinic
+- ./mvnw package
 
 
 3. **Run the Application**: Once the project is built successfully, run the application using the following command:
 
-java -jar target/spring-petclinic-*.jar
+- java -jar target/spring-petclinic-*.jar
 
 
 4. **Access the Application**: The Spring PetClinic application will be accessible at `http://localhost:8080`.
@@ -47,11 +47,5 @@ Contributions to Spring PetClinic are welcome! If you would like to contribute, 
 - Submit a pull request to the `main` branch of the original repository.
 
 Please make sure to follow the coding conventions and best practices established in the project.
-
-## License
-
-Spring PetClinic is licensed under the [MIT License](https://github.com/spring-projects/spring-petclinic/blob/main/LICENSE). By contributing to this project, you agree to abide by its terms and conditions.
-
-For more information, refer to the [official repository](https://github.com/spring-projects/spring-petclinic).
 
 
