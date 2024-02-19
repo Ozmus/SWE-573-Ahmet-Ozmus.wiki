@@ -1,6 +1,6 @@
 # Spring PetClinic
 
-Welcome to the SWE-573-AO repository! In this wiki page, an overview of the Spring PetClinic project is explained. The purpose of it is to adapting the wiki page and demonstrate the syntax and sturcture. This wiki page includes overview, features, how to get started, and how to contribute sections.
+Welcome to the SWE-573-Ahmet-Ozmus repository! In this wiki page, an overview of the Spring PetClinic project is explained. The purpose of it is to adapting the wiki page and demonstrate the syntax and structure. This wiki page includes overview, features, how to get started, and how to contribute sections.
 
 ## Overview
 
