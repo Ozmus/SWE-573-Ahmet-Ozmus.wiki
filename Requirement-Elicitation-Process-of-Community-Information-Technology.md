@@ -3,3 +3,10 @@ In this wiki page, requirement elicitation of community information technology i
 # Description
 
 The project aims to create an information technology for communities. The mechanism of the project allow each community to define its own specific structure. Information may include tools, materials and design of the community. 
+
+# Questions
+
+* How people contact with their community?
+* Which community platforms are used currently? 
+* What makes the current technologies good? 
+* What are the problems of the current technologies?
