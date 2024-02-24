@@ -4,7 +4,7 @@ In this wiki page, an overview of the Spring PetClinic project is explained. The
 
 Spring PetClinic is an open-source project built on the Spring framework, aimed at illustrating best practices for constructing web applications using Spring technologies. It acts as a model application for developers getting acquainted with Spring, showcasing the integration of various Spring features within a practical context.
 
-#Description
+# Description
 Spring PetClinic is a web application designed to manage the day-to-day operations of a veterinary clinic. Its functionalities include pet and owner management, appointment scheduling, and staff administration. Users can perform tasks like adding new pets, registering owners, scheduling appointments, and overseeing clinic personnel.
 
 The project underscores the utilization of Spring technologies such as Spring Boot, Spring MVC, Spring Data JPA, and Spring Security to create a resilient and scalable web application. It adheres to principles like dependency injection, aspect-oriented programming, and convention over configuration, which are fundamental tenets of the Spring framework.
