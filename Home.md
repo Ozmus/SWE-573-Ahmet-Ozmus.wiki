@@ -23,5 +23,5 @@ Value
 # Additional
 * You may check the project link https://github.com/spring-projects/spring-petclinic
 * The project has:
-  -7.1k stars
-  -22k forks 
+  - 7.1k stars
+  - 22k forks 
