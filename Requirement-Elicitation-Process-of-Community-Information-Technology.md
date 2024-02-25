@@ -10,3 +10,8 @@ The project aims to create an information technology for communities. The mechan
 * Which community platforms are used currently? 
 * What makes the current technologies good? 
 * What are the problems of the current technologies?
+* How can they be improved?
+* What features would you like in a community information technology?
+* What type of information you share within your community?
+
+
