@@ -14,4 +14,10 @@ The project aims to create an information technology for communities. The mechan
 * What features would you like in a community information technology?
 * What type of information you share within your community?
 
+* Is there going to be user mechanism? If yes, how they are going to be authenticated?
+* Who is going to be able to create a new community?
+* Who is going to be able to edit the community?
+* Who is going to be able to add information to the community?
+
+
 
