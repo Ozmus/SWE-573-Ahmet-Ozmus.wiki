@@ -1,5 +1,3 @@
-In this wiki page, requirement elicitation of community information technology is shown. The wiki page includes description of the project, questions that is tried answered through the process , and the results.
-
 # Description
 
 In this wiki page information gathered from the elicitation process is used to shape requirements. (https://github.com/Ozmus/SWE-573-Ahmet-Ozmus/wiki/Requirement-Elicitation-Process-of-Community-Information-Technology)
