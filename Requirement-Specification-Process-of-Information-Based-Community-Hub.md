@@ -8,9 +8,8 @@ In this wiki page information gathered from the elicitation process is used to s
 
 ### Log In Requirements 
 
-* L-1. The system shall provide registration to the application with email
-* L-2. The system shall provide log in mechanism using email and password
-
+1- The system shall provide registration to the application with email
+2- The system shall provide log in mechanism using email and password
 3. The system shall provide creating community mechanism to the users
 4. When a user creates a community the system shall assign the user as the creator of that community
 5. When an owner or moderator assign a user as moderator the system shall assign moderator role to that user for that specific community
