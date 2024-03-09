@@ -5,10 +5,8 @@ In this wiki page information gathered from the elicitation process is used to s
 # Functional Requirements
 
 * Log In Requirements
-
-L-1. The system shall provide registration to the application with email
-
-L-2. The system shall provide log in mechanism using email and password
+* * L-1. The system shall provide registration to the application with email
+* * L-2. The system shall provide log in mechanism using email and password
 
 3. The system shall provide creating community mechanism to the users
 4. When a user creates a community the system shall assign the user as the creator of that community
