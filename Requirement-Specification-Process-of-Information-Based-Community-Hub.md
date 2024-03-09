@@ -2,11 +2,14 @@
 
 In this wiki page information gathered from the elicitation process is used to shape requirements. (https://github.com/Ozmus/SWE-573-Ahmet-Ozmus/wiki/Requirement-Elicitation-Process-of-Community-Information-Technology)
 
-# Functional Requirements
+# Requirements
 
-== Log In Requirements ==
-* * L-1. The system shall provide registration to the application with email
-* * L-2. The system shall provide log in mechanism using email and password
+## Functional Requirements
+
+### Log In Requirements 
+
+* L-1. The system shall provide registration to the application with email
+* L-2. The system shall provide log in mechanism using email and password
 
 3. The system shall provide creating community mechanism to the users
 4. When a user creates a community the system shall assign the user as the creator of that community
