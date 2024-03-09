@@ -4,7 +4,7 @@ In this wiki page information gathered from the elicitation process is used to s
 
 # Functional Requirements
 
-* Log In Requirements
+== Log In Requirements ==
 * * L-1. The system shall provide registration to the application with email
 * * L-2. The system shall provide log in mechanism using email and password
 
