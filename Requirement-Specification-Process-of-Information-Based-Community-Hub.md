@@ -4,6 +4,8 @@ In this wiki page information gathered from the elicitation process is used to s
 
 # Requirements
 
+- Functional Requirements
+
 1. The system shall provide registration to the application with email
 2. The system shall provide log in mechanism using email and password
 3. The system shall provide creating community mechanism to the users
