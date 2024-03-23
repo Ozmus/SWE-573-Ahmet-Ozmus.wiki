@@ -32,8 +32,6 @@ In this wiki page information gathered from the elicitation process is used to s
 * C5. Community page shall include description and followers informations of that community.
 * C6. A community shall include specific content types for itself.
 
-
-
 ### User Requirements
 
 * U1. The user shall be able to create a community by a unique name, description, and a privacy policy (public or private)
@@ -43,10 +41,8 @@ In this wiki page information gathered from the elicitation process is used to s
 * U5. While a user does not have any community, the user shall see the contents of popular communities on the home page.
 * U6. The user shall be able to up vote or down vote the contents which he/she has access.
 * U7. The user shall be able to comment the contents which he/she has access.
-
-
-
-
+* U8. The user shall be able to follow the other users.
+* U9. The user shall be able to leave the community.
 
 
 ### Managements Requirements
@@ -58,10 +54,12 @@ In this wiki page information gathered from the elicitation process is used to s
 * M5. When an owner or moderator kick a user the system shall delete the user from that community
 * M6. When an owner kick a moderator in that community the system shall delete the user from that community
 * M7. When an owner retrieve a moderator's role the system shall delete the user's moderator role in that community
-* M8. A moderator or creator shall be able to create new content type with specifying its fields (name as text and value as w3c data types).
-* M9. A moderator or creator shall be able to delete a content type which already exist in the community.
-* M10. A moderator or creator shall be able to edit a content type with specifying its new fields (name as text and value as w3c data types) or deleting existing fields.
+* M8. A moderator or owner shall be able to create new content type with specifying its fields (name as text and value as w3c data types).
+* M9. A moderator or owner shall be able to delete a content type which already exist in the community.
+* M10. A moderator or owner shall be able to edit a content type with specifying its new fields (name as text and value as w3c data types) or deleting existing fields.
 * M11. While community's privacy status is private, a moderator or creator shall be able to invite users using their email addresses.
+* M12. If there is only one owner in a community then the system shall not allow the owner to leave the community.
+
 
 
 
