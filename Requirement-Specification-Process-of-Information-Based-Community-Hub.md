@@ -43,6 +43,7 @@ In this wiki page information gathered from the elicitation process is used to s
 * U7. The user shall be able to comment the contents which he/she has access.
 * U8. The user shall be able to follow the other users.
 * U9. The user shall be able to leave the community.
+* U10. The user shall be able to unfollow the users.
 
 
 ### Managements Requirements
@@ -67,6 +68,7 @@ In this wiki page information gathered from the elicitation process is used to s
 * S1. The user shall be able to search contents on home page with including at least one of the community name, content title, content type, and user name of the poster information.
 * S2. The creator or moderator shall be able to search users on management page  with including at least one of user email address, and user name.
 * S3. The creator or moderator shall be able to search content types on management page  with including content type name.
+* S4. The user shall be able to search followers with username.
 
 
 
