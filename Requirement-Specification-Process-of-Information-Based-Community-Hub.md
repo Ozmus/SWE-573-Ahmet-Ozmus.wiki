@@ -63,7 +63,7 @@ In this wiki page information gathered from the elicitation process is used to s
 * M13. The creator shall be able to archive the community. Contents will be still available, yet no new posts will be allowed.
 * M14. The creator shall be able to unarchive an archived community.
 * M15. The creator or moderator shall be able to delete posts which posted in community.
-
+* M16. The creator or moderator shall be able to edit community description.
 
 ### Search Requirements
 
