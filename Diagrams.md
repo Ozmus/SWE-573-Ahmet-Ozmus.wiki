@@ -1,0 +1,1 @@
+In this wiki page, diagrams about the community information web site is shown.
