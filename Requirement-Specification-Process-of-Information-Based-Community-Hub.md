@@ -59,8 +59,14 @@ In this wiki page information gathered from the elicitation process is used to s
 * M10. A moderator or owner shall be able to edit a content type with specifying its new fields (name as text and value as w3c data types) or deleting existing fields.
 * M11. While community's privacy status is private, a moderator or creator shall be able to invite users using their email addresses.
 * M12. If there is only one owner in a community then the system shall not allow the owner to leave the community.
+* M13. The creator shall be able to archive the community. Contents will be still available, yet no new posts will be allowed.
+* M14. The creator shall be able to unarchive an archived community.
 
+### Search Requirements
 
+* S1. The user shall be able to search contents on home page with including at least one of the community name, content title, content type, and user name of the poster information.
+* S2. The creator or moderator shall be able to search users on management page  with including at least one of user email address, and user name.
+* S3. The creator or moderator shall be able to search content types on management page  with including content type name.
 
 
 
