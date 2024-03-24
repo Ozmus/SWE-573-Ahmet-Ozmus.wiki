@@ -62,6 +62,8 @@ In this wiki page information gathered from the elicitation process is used to s
 * M12. If there is only one owner in a community then the system shall not allow the owner to leave the community.
 * M13. The creator shall be able to archive the community. Contents will be still available, yet no new posts will be allowed.
 * M14. The creator shall be able to unarchive an archived community.
+* M15. The creator or moderator shall be able to delete posts which posted in community.
+
 
 ### Search Requirements
 
