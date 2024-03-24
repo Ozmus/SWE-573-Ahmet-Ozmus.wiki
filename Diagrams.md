@@ -1,1 +1,5 @@
 In this wiki page, diagrams about the community information web site is shown.
+
+# Use Case Diagram
+
+![Use Case Diagram](https://github.com/Ozmus/SWE-573-Ahmet-Ozmus/assets/49372146/1026df5f-1da7-4752-ae32-5d80dfcc75fe)
